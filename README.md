@@ -1,1 +1,0 @@
-# RABTECH-db_migration_capstone-task6
